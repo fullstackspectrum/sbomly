@@ -1,0 +1,24 @@
+# Site docs for fullstackspectrum.com/docs/sbomly/.
+# The website's scripts/build_docs.py reads this file and the pages it lists.
+# Paths are relative to this folder. A page's slug is its path without ".md"
+# ("index" becomes the tool's landing page), so keep file names stable: they are URLs.
+
+name = "Sbomly"
+tagline = "Diffs two SBOMs and flags the integrity, licence and supplier changes worth a review."
+accent = "orange"
+
+[[section]]
+name = "Start"
+pages = ["index.md", "getting-started.md", "install.md"]
+
+[[section]]
+name = "Guides"
+pages = ["guides/github-action.md", "guides/ci-gating.md", "guides/diff-view.md"]
+
+[[section]]
+name = "Reference"
+pages = ["reference/cli.md", "reference/findings.md", "reference/matching.md", "reference/formats.md", "reference/json.md"]
+
+[[section]]
+name = "Project"
+pages = ["../CHANGELOG.md"]
